@@ -1,0 +1,15 @@
+[package]
+name = "cathexis"
+version = "0.1.0"
+edition = "2021"
+
+[profile.release]
+lto = "thin"
+codegen-units = 1
+opt-level = "s"
+panic = "abort"
+
+[dependencies]
+# Bevy for 3D + UI. Use a stable API version.
+bevy = { version = "0.11", features = ["png"] }
+
